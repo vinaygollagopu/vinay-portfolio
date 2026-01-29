@@ -1,7 +1,6 @@
 
-        // ============================================
 // SPIDER WEB FOLLOW CURSOR EFFECT 🕸️
-// ============================================
+
 document.addEventListener("DOMContentLoaded", () => {
 
 const webCanvas = document.getElementById("spiderWeb");
@@ -30,9 +29,9 @@ document.addEventListener("mousemove", (e) => {
 function drawSpiderWeb() {
   webCtx.clearRect(0, 0, webCanvas.width, webCanvas.height);
 
-  // glowing web
-  webCtx.strokeStyle = "rgba(0, 200, 255, 0.6)";   // light blue web
-webCtx.shadowColor = "rgba(0, 200, 255, 1)";     // glow color
+  
+  webCtx.strokeStyle = "rgba(0, 200, 255, 0.6)";   
+webCtx.shadowColor = "rgba(0, 200, 255, 1)";     
 webCtx.shadowBlur = 12;
 
 webCtx.shadowBlur = 10;
@@ -45,7 +44,7 @@ webCtx.shadowBlur = 10;
     webCtx.stroke();
   }
 
-  // Spider web nodes
+ 
   webPoints.forEach(p => {
     webCtx.beginPath();
     webCtx.arc(p.x, p.y, 2, 0, Math.PI * 2);
@@ -59,10 +58,10 @@ webCtx.shadowBlur = 10;
 drawSpiderWeb();
 });
 
-// ============================================
-// CYBERPUNK SPIDER-MAN PORTFOLIO - JAVASCRIPT
-// Pure vanilla JS - No frameworks
-// ============================================
+
+
+
+
 
 document.addEventListener('DOMContentLoaded', () => {
   initParticles();
@@ -73,9 +72,9 @@ document.addEventListener('DOMContentLoaded', () => {
   initParallax();
 });
 
-// ============================================
+
 // PARTICLE SYSTEM
-// ============================================
+
 
 function initParticles() {
   const canvas = document.getElementById('particles');
@@ -191,15 +190,15 @@ const count = 80;
   window.addEventListener('resize', resize);
 }
 
-// ============================================
+
 // TYPING ANIMATION
-// ============================================
+
 
 function initTypingAnimation() {
   const element = document.getElementById('typing-text');
   if (!element) return;
   
-  const words = ['Backend Engineer', 'Android Developer', 'IoT Innovator', 'AI Explorer'];
+  const words = ['FrontEnd Developer', 'Backend  Developer', 'SQL Developer', 'Software Engineer'];
   let wordIndex = 0;
   let charIndex = 0;
   let isDeleting = false;
@@ -234,9 +233,9 @@ function initTypingAnimation() {
   type();
 }
 
-// ============================================
+
 // SCROLL REVEAL (POP-UP ANIMATION)
-// ============================================
+
 
 function initScrollReveal() {
   const reveals = document.querySelectorAll('.reveal');
@@ -255,9 +254,9 @@ function initScrollReveal() {
   reveals.forEach(el => observer.observe(el));
 }
 
-// ============================================
+
 // SCROLL PROGRESS BAR
-// ============================================
+
 
 function initScrollProgress() {
   const progressBar = document.querySelector('.scroll-progress');
@@ -271,9 +270,9 @@ function initScrollProgress() {
   });
 }
 
-// ============================================
+
 // 3D TILT EFFECT
-// ============================================
+
 
 function init3DTilt() {
   const container = document.getElementById('tilt-container');
@@ -298,15 +297,14 @@ function init3DTilt() {
   });
 }
 
-// ============================================
+
 // PARALLAX EFFECT
-// ============================================
 
 function initParallax() {
   const nodes = document.querySelectorAll('.spider-node');
   const circles = document.querySelectorAll('.hud-circle');
   
-  // Check for reduced motion preference
+
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   
   window.addEventListener('scroll', () => {
@@ -325,9 +323,9 @@ function initParallax() {
   });
 }
 
-// ============================================
+
 // SMOOTH SCROLL FOR ANCHOR LINKS
-// ============================================
+
 
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', function(e) {
